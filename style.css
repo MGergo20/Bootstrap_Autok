@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    background-color: whitesmoke;
+}
+#erdekesseg{
+    text-align: center;
+}
+.card-img-top{
+    width: 300px;
+    margin: auto;
+}
+article{
+    padding: 10px;
+    align-items: start;
+    display: grid;
+    grid: 20px;
+    grid-template-columns: 1fr 1fr;
+
+}
+article h4{
+    gap: 10px;
+    padding: 5px;
+    border: 1px solid rgba(229, 229, 226);
+    background-color: rgba(247, 247, 244);
+}
+.card-title{
+    color: rgba(55, 152, 156);
+}
+header{
+    margin-left: 15px;
+    color: rgba(0, 135, 104);
+}
+nav{
+    background-color: rgba(0, 135, 104);
+}
+.nav{
+    margin-left: 5px;
+}
+aside{
+    padding: 10px;
+}
+aside img{
+    width: 400px;
+    padding: 10px;
+    border: 1px solid rgba(223, 227, 229);
+    border-radius: 5px;
+}
+footer{
+    padding: 5px;
+    text-align: center;
+    color: rgba(55, 146, 121);
+}
+
+.nav-link {
+    color: rgba(94, 188, 140);
+}
+.nav-link:hover {
+    color: blue;
+}
+
+.border-start {
+  border-color: #0d6efd; 
+  padding-left: 1.5rem;  
+}
+
+.border-start > div {
+  position: relative;
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.border-start > div::before {
+  content: "";
+  position: absolute;
+  left: -1rem;  
+  top: 0.3rem;   
+  width: 0.6rem;
+  height: 0.6rem;
+  background-color: #0d6efd;  
+  border-radius: 50%;
+}
+
+
+.border-start p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+h2 {
+  color: #0d6efd;
+  margin-bottom: 1.5rem;
+}
+
